@@ -8,10 +8,11 @@ https://www.youtube.com/watch?v=5THfjB7V0NQ
 
 https://www.youtube.com/watch?v=DRojnhwBRDM
 
-Install  
+Install
+```
 $ git clone https://github.com/cccnqu/otrak.git
 $ cd otrak
 $ npm install
-
-Test  
+```
+Test    
 $ mocha
